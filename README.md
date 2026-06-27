@@ -28,3 +28,4 @@ public class Main {
     }
 ```
 
+theme: jekyll-theme-minimal
